@@ -1,0 +1,21 @@
+# Gradle files
+.gradle/
+build/
+app/build/
+
+# Local configuration files (contains API Keys and SDK paths)
+local.properties
+
+# Android Studio / IDEA files
+.idea/
+*.iml
+.navigation/
+
+# Log files
+*.log
+
+# Build & Agent metadata
+.kotlin/
+.artifacts/
+.claude/
+.agents/
